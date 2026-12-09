@@ -605,15 +605,19 @@ app.get('/api/responses/export/csv', async (_req: Request, res: Response) => {
   res.send(csvContent);
 });
 
-// Serve the built frontend so one live process serves both the UI and API.
+// Serve the built frontend in the local single-server production setup.
 const distDir = path.resolve(process.cwd(), 'dist');
-if (fs.existsSync(distDir)) {
+if (process.env.VERCEL !== '1' && fs.existsSync(distDir)) {
   app.use(express.static(distDir));
   app.get('*', (_req: Request, res: Response) => {
     res.sendFile(path.join(distDir, 'index.html'));
   });
 }
 
-app.listen(PORT, () => {
-  console.log(`QMS Survey API server running at http://localhost:${PORT}`);
-});
+export default app;
+
+if (process.env.VERCEL !== '1') {
+  app.listen(PORT, () => {
+    console.log(`QMS Survey API server running at http://localhost:${PORT}`);
+  });
+}
