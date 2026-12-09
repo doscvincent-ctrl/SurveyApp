@@ -140,8 +140,7 @@ export function TicketsPage() {
 
   const isReadyForSurvey = (t: TicketRecord): boolean => {
     const status = (t.ticketStatus || '').trim().toLowerCase();
-    // Manual/sample tickets without a status are treated as ready; sheet tickets check readyStatusSet
-    if (!status) return t.source === 'manual';
+    if (!status) return false;
     return readyStatusSet.has(status);
   };
 

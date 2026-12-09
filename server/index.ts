@@ -99,7 +99,7 @@ async function syncFromConfiguredSheet(
 
 function isTicketReadyForSurvey(ticket: TicketRecord, readyStatuses: string[]): boolean {
   const status = (ticket.ticketStatus || '').trim().toLowerCase();
-  if (!status) return ticket.source === 'manual';
+  if (!status) return false;
   const readySet = new Set(readyStatuses.map((s) => s.trim().toLowerCase()).filter(Boolean));
   return readySet.has(status);
 }
@@ -154,6 +154,10 @@ app.get('/api/survey/ticket/:id', async (req: Request, res: Response) => {
   const ticket = db.tickets.find((t) => t.id === ticketId || t.linkedTicketId === ticketId);
   if (!ticket) {
     res.status(404).json({ error: 'Ticket not found.' });
+    return;
+  }
+  if (!isTicketReadyForSurvey(ticket, db.settings.readyForSurveyStatuses)) {
+    res.status(409).json({ error: 'This ticket is not deployed yet. A survey is not available.' });
     return;
   }
   const existingResponse = db.responses.find(
@@ -411,6 +415,24 @@ app.get('/api/responses/:id', async (req: Request, res: Response) => {
 app.post('/api/responses', async (req: Request, res: Response) => {
   const body = req.body as Omit<SurveyResponse, 'id' | 'submittedAt'>;
 
+  const db = await readDb();
+  const ticketId = body.ticketId || body.metadata?.linkedTicketId || body.summary?.ticketReference || '';
+  if (!ticketId) {
+    res.status(400).json({ error: 'A deployed ticket must be selected before submitting the survey.' });
+    return;
+  }
+  const ticket = db.tickets.find(
+    (t) => t.id === ticketId || t.linkedTicketId === ticketId || t.ticketReference === ticketId
+  );
+  if (!ticket) {
+    res.status(404).json({ error: 'Ticket not found.' });
+    return;
+  }
+  if (!isTicketReadyForSurvey(ticket, db.settings.readyForSurveyStatuses)) {
+    res.status(409).json({ error: 'This ticket is not deployed yet. A survey is not available.' });
+    return;
+  }
+
   if (!body.summary?.clientOrganization?.trim()) {
     res.status(400).json({ error: 'Client Organization is required.' });
     return;
@@ -431,7 +453,6 @@ app.post('/api/responses', async (req: Request, res: Response) => {
     return;
   }
 
-  const db = await readDb();
   const responseRecord: SurveyResponse = {
     id: crypto.randomUUID(),
     ticketId: body.ticketId || body.metadata?.linkedTicketId || body.summary?.ticketReference || '',
@@ -584,9 +605,9 @@ app.get('/api/responses/export/csv', async (_req: Request, res: Response) => {
   res.send(csvContent);
 });
 
-// Serve built frontend in production when dist/ exists
+// Serve the built frontend so one live process serves both the UI and API.
 const distDir = path.resolve(process.cwd(), 'dist');
-if (fs.existsSync(distDir) && process.env.NODE_ENV === 'production') {
+if (fs.existsSync(distDir)) {
   app.use(express.static(distDir));
   app.get('*', (_req: Request, res: Response) => {
     res.sendFile(path.join(distDir, 'index.html'));

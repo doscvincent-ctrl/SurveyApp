@@ -30,7 +30,7 @@
       "daysPending": "Age",
       "createdBy": "Reported By"
     },
-    "lastSyncedAt": "2026-12-09T06:14:53.794Z"
+    "lastSyncedAt": "2026-12-09T06:29:52.105Z"
   },
   "tickets": [
     {
@@ -48,7 +48,7 @@
       "daysPending": "130",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL001",
         "Properties": "MRCPH",
@@ -90,7 +90,7 @@
       "daysPending": "55",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL002",
         "Properties": "MRCPH",
@@ -134,7 +134,7 @@
       "actualResult": "Credits after cancellation are reverting after cancellation",
       "commentsSample": "Please submit a test case results.",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL003",
         "Properties": "MRCPH",
@@ -177,7 +177,7 @@
       "createdBy": "Maicel Oliva",
       "commentsSample": "need CRF/ \"Change the word “Employee” to “Colleague.”\n\"",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL004",
         "Properties": "MRCPH",
@@ -219,7 +219,7 @@
       "daysPending": "21",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL005",
         "Properties": "MRCPH",
@@ -263,7 +263,7 @@
       "actualResult": "All approved application cancellation was sending an email both approver and filer",
       "commentsSample": "Sub Task:\nMRCPH - Application Cancellcation Approval - Remove Cut-off Filter\nMRCPH - Application Cancellation Email Notification - TK Applications\nMRCPH - Application Cancellation Email Notification - LV Applications\nMRCPH - Application Cancellation Email Notification - TK Applications Approval\nMRCPH - Application Cancellation Email Notification - LV Applications Approval\nMRCPH - Application Cancellation Email Notification - TK Applications Disapproval\nMRCPH - Application Cancellation Email Notification - LV Applications Disapproval\nMRCPH - Double Application Cancellation Trap - TK Applications\nMRCPH - Double Application Cancellation Trap - LV Applications",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL006",
         "Properties": "MRCPH",
@@ -305,7 +305,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL007",
         "Properties": "MRCPH",
@@ -347,7 +347,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL008",
         "Properties": "MRCPH",
@@ -389,7 +389,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL009",
         "Properties": "MRCPH",
@@ -431,7 +431,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL010",
         "Properties": "MRCPH",
@@ -473,7 +473,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL011",
         "Properties": "MRCPH",
@@ -516,7 +516,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "refactor the script to be more accurate",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL012",
         "Properties": "MRCPH",
@@ -560,7 +560,7 @@
       "actualResult": "Trap was successfully added",
       "commentsSample": "Sub Task:\nMRCPH - Trap for Level 5 employees with schedule on holiday to file whole day OT [EMP Portal]\nMRCPH - Trap for Level 5 employees with schedule on holiday to file whole day OT [HR Portal]\nMRCPH - Fix Auto Fetch for OT Application in HR Filing in Behalf",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL013",
         "Properties": "MRCPH",
@@ -604,7 +604,7 @@
       "actualResult": "Additional column was added to the table.",
       "commentsSample": "Sub Task:\nMRCPH - Add job level number column on Employee data report\nMRCPH - Add job level number column on Employee data report [Export]",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL014",
         "Properties": "MRCPH",
@@ -647,7 +647,7 @@
       "createdBy": "Hazel Salapa",
       "actualResult": "Added trappings",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL015",
         "Properties": "MRCPH",
@@ -690,7 +690,7 @@
       "createdBy": "Hazel Salapa",
       "actualResult": "Added trappings",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL016",
         "Properties": "MRCPH",
@@ -733,7 +733,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "https://docs.google.com/spreadsheets/d/10Rs6meoJkRqO5-OQZhwH84tMEZsvmQU_5tBVardQBkE/edit?gid=0#gid=0",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL017",
         "Properties": "MRCPH",
@@ -775,7 +775,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL018",
         "Properties": "MRCPH",
@@ -817,7 +817,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL019",
         "Properties": "MRCPH",
@@ -859,7 +859,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL020",
         "Properties": "MRCPH",
@@ -901,7 +901,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL021",
         "Properties": "MRCPH",
@@ -943,7 +943,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL022",
         "Properties": "MRCPH",
@@ -985,7 +985,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL023",
         "Properties": "MRCPH",
@@ -1027,7 +1027,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL024",
         "Properties": "MRCPH",
@@ -1069,7 +1069,7 @@
       "daysPending": "-1",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL025",
         "Properties": "MRCPH",
@@ -1111,7 +1111,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL026",
         "Properties": "MRCPH",
@@ -1153,7 +1153,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL027",
         "Properties": "MRCPH",
@@ -1195,7 +1195,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL028",
         "Properties": "MRCPH",
@@ -1237,7 +1237,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL029",
         "Properties": "MRCPH",
@@ -1279,7 +1279,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL030",
         "Properties": "MRCPH",
@@ -1321,7 +1321,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL031",
         "Properties": "MRCPH",
@@ -1363,7 +1363,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL032",
         "Properties": "MRCPH",
@@ -1405,7 +1405,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL033",
         "Properties": "MRCPH",
@@ -1447,7 +1447,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL034",
         "Properties": "MRCPH",
@@ -1489,7 +1489,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL035",
         "Properties": "MRCPH",
@@ -1531,7 +1531,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL036",
         "Properties": "MRCPH",
@@ -1573,7 +1573,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL037",
         "Properties": "MRCPH",
@@ -1615,7 +1615,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL038",
         "Properties": "MRCPH",
@@ -1657,7 +1657,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL039",
         "Properties": "MRCPH",
@@ -1699,7 +1699,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL040",
         "Properties": "MRCPH",
@@ -1741,7 +1741,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL041",
         "Properties": "MRCPH",
@@ -1783,7 +1783,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL042",
         "Properties": "MRCPH",
@@ -1825,7 +1825,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL043",
         "Properties": "MRCPH",
@@ -1867,7 +1867,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL044",
         "Properties": "MRCPH",
@@ -1909,7 +1909,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL045",
         "Properties": "MRCPH",
@@ -1951,7 +1951,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL046",
         "Properties": "MRCPH",
@@ -1993,7 +1993,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL047",
         "Properties": "MRCPH",
@@ -2035,7 +2035,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL048",
         "Properties": "MRCPH",
@@ -2077,7 +2077,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL049",
         "Properties": "MRCPH",
@@ -2119,7 +2119,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL050",
         "Properties": "MRCPH",
@@ -2161,7 +2161,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL051",
         "Properties": "MRCPH",
@@ -2203,7 +2203,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL052",
         "Properties": "MRCPH",
@@ -2245,7 +2245,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL053",
         "Properties": "MRCPH",
@@ -2287,7 +2287,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL054",
         "Properties": "MRCPH",
@@ -2329,7 +2329,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL055",
         "Properties": "MRCPH",
@@ -2371,7 +2371,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL056",
         "Properties": "MRCPH",
@@ -2413,7 +2413,7 @@
       "daysPending": "55",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL057",
         "Properties": "MRCPH",
@@ -2455,7 +2455,7 @@
       "daysPending": "191",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL058",
         "Properties": "MRCPH",
@@ -2497,7 +2497,7 @@
       "daysPending": "191",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL059",
         "Properties": "MRCPH",
@@ -2540,7 +2540,7 @@
       "createdBy": "Maicel Oliva",
       "actualResult": "modified view.php and added two new joins in vw_dataemployees table",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL060",
         "Properties": "MRCPH",
@@ -2582,7 +2582,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL061",
         "Properties": "MRCPH",
@@ -2625,7 +2625,7 @@
       "createdBy": "Maicel Oliva",
       "actualResult": "modified edit_view.php",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL062",
         "Properties": "MRCPH",
@@ -2667,7 +2667,7 @@
       "daysPending": "49",
       "createdBy": "Hazel Salapa",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL063",
         "Properties": "MRCPH",
@@ -2709,7 +2709,7 @@
       "daysPending": "1",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL064",
         "Properties": "MRCPH",
@@ -2751,7 +2751,7 @@
       "daysPending": "13",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL065",
         "Properties": "MRCPH",
@@ -2795,7 +2795,7 @@
       "actualResult": "CRF - https://drive.google.com/file/d/1FZ6jJIAhpC-kRIHJcN-pax6lMNfBQVje/view?usp=sharing",
       "commentsSample": "Sub Task:\r\nMRCPH - Leaves with expiration Coverage Date [EMP PORTAL]\r\nMRCPH - Leaves with expiration Coverage Date [HR PORTAL]",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL066",
         "Properties": "MRCPH",
@@ -2837,7 +2837,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL067",
         "Properties": "MRCPH",
@@ -2879,7 +2879,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL068",
         "Properties": "MRCPH",
@@ -2921,7 +2921,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL069",
         "Properties": "MRCPH",
@@ -2963,7 +2963,7 @@
       "daysPending": "0",
       "createdBy": "Hazel Salapa",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL070",
         "Properties": "MRCPH",
@@ -3006,7 +3006,7 @@
       "createdBy": "Maicel Oliva",
       "actualResult": "fixed emp_aaTraps in empportals_utils.php",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL071",
         "Properties": "MRCPH",
@@ -3048,7 +3048,7 @@
       "daysPending": "0",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL072",
         "Properties": "MRCPH",
@@ -3090,7 +3090,7 @@
       "daysPending": "0",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL073",
         "Properties": "MRCPH",
@@ -3132,7 +3132,7 @@
       "daysPending": "0",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL074",
         "Properties": "MRCPH",
@@ -3174,7 +3174,7 @@
       "daysPending": "0",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL075",
         "Properties": "MRCPH",
@@ -3216,7 +3216,7 @@
       "daysPending": "0",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL076",
         "Properties": "MRCPH",
@@ -3258,7 +3258,7 @@
       "daysPending": "0",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL077",
         "Properties": "MRCPH",
@@ -3300,7 +3300,7 @@
       "daysPending": "0",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL078",
         "Properties": "MRCPH",
@@ -3342,7 +3342,7 @@
       "daysPending": "0",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL079",
         "Properties": "MRCPH",
@@ -3384,7 +3384,7 @@
       "daysPending": "0",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL080",
         "Properties": "MRCPH",
@@ -3426,7 +3426,7 @@
       "daysPending": "0",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL081",
         "Properties": "MRCPH",
@@ -3468,7 +3468,7 @@
       "daysPending": "0",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL082",
         "Properties": "MRCPH",
@@ -3510,7 +3510,7 @@
       "daysPending": "0",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL083",
         "Properties": "MRCPH",
@@ -3554,7 +3554,7 @@
       "actualResult": "Added paramaters to view.php to enable fitlers for both viewing and export",
       "commentsSample": "MRCPH - Managers Portal: Tardiness Report - Employee Filter\nMRCPH - Managers Portal: Tardiness Report - Date Filter\nMRCPH - Managers Portal: Tardiness Report [Filters Applied]",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL084",
         "Properties": "MRCPH",
@@ -3597,7 +3597,7 @@
       "createdBy": "Maicel Oliva",
       "actualResult": "modified add_dates.php for CS Filing",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL085",
         "Properties": "MRCPH",
@@ -3641,7 +3641,7 @@
       "actualResult": "Modified its corresponding index.html,controller and php for backend side",
       "commentsSample": "Sub Task:\nMRCPH - Daily Schedule Report - Employees Filter Active Employees List for Default\r\nMRCPH - Daily Schedule Report - Multiple Select Employees Filter\r\nMRCPH - Daily Schedule Report - Position Filter\r\nMRCPH - Daily Schedule Report - Account Status Filter\r\nMRCPH - Daily Schedule Report - Classification Filter\r\nMRCPH - Daily Schedule Report - Job Level Filter",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL086",
         "Properties": "MRCPH",
@@ -3683,7 +3683,7 @@
       "daysPending": "0",
       "createdBy": "Hazel Salapa",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL087",
         "Properties": "MRCPH",
@@ -3725,7 +3725,7 @@
       "daysPending": "0",
       "createdBy": "Hazel Salapa",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL088",
         "Properties": "MRCPH",
@@ -3769,7 +3769,7 @@
       "actualResult": "created a helper function to fetch approver1 to approver4 status and to be used among TK apps. Modified their corresponding export.php as well for the columns addition.",
       "commentsSample": "Sub Task:\r\nMRCPH - Export TK applications Report - Add Approvers Column [Leaves] \r\nMRCPH - Export TK applications Report - Display Cancellation Approved [Leaves] \r\nMRCPH - Export TK applications Report - Add Approvers Column [AA] \r\nMRCPH - Export TK applications Report - Display Cancellation Approved [AA] \r\nMRCPH - Export TK applications Report - Add Approvers Column [Overtime] \r\nMRCPH - Export TK applications Report - Display Cancellation Approved [Overtime] \r\nMRCPH - Export TK applications Report - Add Approvers Column [CS] \r\nMRCPH - Export TK applications Report - Display Cancellation Approved [CS] \r\nMRCPH - Export TK applications Report - Add Approvers Column [OB Trip]  \r\nMRCPH - Export TK applications Report - Display Cancellation Approved [OB Trip] \r\nMRCPH - TK Portal Timekeeping & Leave Cancelled Applications - Display Approver Name \r\nMRCPH - Export TK applications Report - Add Approvers Column [Cancellation Application]",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL089",
         "Properties": "MRCPH",
@@ -3811,7 +3811,7 @@
       "daysPending": "1",
       "createdBy": "Hazel Salapa",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL090",
         "Properties": "MRCPH",
@@ -3853,7 +3853,7 @@
       "daysPending": "1",
       "createdBy": "Hazel Salapa",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL091",
         "Properties": "MRCPH",
@@ -3895,7 +3895,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL092",
         "Properties": "MRCPH",
@@ -3937,7 +3937,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL093",
         "Properties": "MRCPH",
@@ -3979,7 +3979,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL094",
         "Properties": "MRCPH",
@@ -4023,7 +4023,7 @@
       "actualResult": "created a helper function that fetches carry over credits, used, expired credits and balance",
       "commentsSample": "Sub Task:\r\nMRCPH - Leave Carried Over Display [TK Portal Leave Balance Report] \r\nMRCPH - Balance + Carried Over Display [TK Portal Leave Balance Report] \r\nMRCPH - Expired Carried Over [TK Portal Leave Balance Report] \r\nMRCPH - Leave Carried Over Display [MNG Portal Leave Balance Report] \r\nMRCPH - Balance + Carried Over Display [MNG Portal Leave Balance Report] \r\nMRCPH - Expired Carried Over [MNG Portal Leave Balance Report] \r\nMRCPH - Leave Carried Over Display [HR Portal Leave Balance Report] \r\nMRCPH - Balance + Carried Over Display [HR Portal Leave Balance Report] \r\nMRCPH - Expired Carried Over [HR Portal Leave Balance Report]",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL095",
         "Properties": "MRCPH",
@@ -4067,7 +4067,7 @@
       "actualResult": "created a helper function that deducts and reverse carry over credits based on user's actions (filing, approval, cancellation)",
       "commentsSample": "Sub Task:\r\nMRCPH - Leave Carried Over Credits Filing \r\nMRCPH - Filed Leave Carried Over Credits Approval \r\nMRCPH - Filed Leave Carried Over Credits Disapproval \r\nMRCPH - Leave Carried Over Credits Filing [HR PORTAL] \r\nMRCPH - Filed Leave Carried Over Credits Revert Pending Cancellation [EMP Portal] \r\nMRCPH - Filed Leave Carried Over Credits Revert Approved Cancellation [HR Portal] \r\nMRCPH - Filed Leave Carried Over Credits Approved Cancellation Approval \r\nMRCPH - Auto Expire VL and SL",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL096",
         "Properties": "MRCPH",
@@ -4111,7 +4111,7 @@
       "actualResult": "created a helper function that fetches carry over credits, used, expired credits and balance",
       "commentsSample": "Sub Task:\r\nMRCPH - Leave Carried Over Display [EMP Portal]\r\nMRCPH - Balance + Carried Over Display [EMP Portal]\r\nMRCPH - Leave Carried Over Display [HR Portal Filing in Behalf] \r\nMRCPH - Balance + Carried Over Display [HR Portal Filing in Behalf] \r\nMRCPH - Leave Carried Over Display [201]\r\nMRCPH - Balance + Carried Over Display [201]",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL097",
         "Properties": "MRCPH",
@@ -4154,7 +4154,7 @@
       "createdBy": "Maricris Deleña",
       "actualResult": "created a helper function that fetches carry over credits, used, expired credits and balance",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL098",
         "Properties": "MRCPH",
@@ -4196,7 +4196,7 @@
       "daysPending": "176",
       "createdBy": "Hazel Salapa",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL099",
         "Properties": "MRCPH",
@@ -4238,7 +4238,7 @@
       "daysPending": "0",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL100",
         "Properties": "MRCPH",
@@ -4280,7 +4280,7 @@
       "daysPending": "0",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL101",
         "Properties": "MRCPH",
@@ -4324,7 +4324,7 @@
       "actualResult": "CRF - https://drive.google.com/file/d/1omPOQLzRemcRalFWKZzYgnpnbOT2nqgz/view?usp=sharing",
       "commentsSample": "Sub Task:\r\nMRCPH - Leave Master Add Modal \r\nMRCPH - Leave Master Add Leave Type Functionality \r\nMRCPH - Leave Master Add Leave Type Functionality Translogs \r\nMRCPH - Leave Master Additional fields for Edit \r\nMRCPH - Leave Master Refresh \r\nMRCPH - Leave Master Filter",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL102",
         "Properties": "MRCPH",
@@ -4366,7 +4366,7 @@
       "daysPending": "8",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL103",
         "Properties": "MRCPH",
@@ -4409,7 +4409,7 @@
       "createdBy": "Hazel Salapa",
       "actualResult": "CRF - https://drive.google.com/file/d/1qOcSDDjOkyfKNF8KQS192rOLfh8VUViq/view?usp=sharing",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL104",
         "Properties": "MRCPH",
@@ -4453,7 +4453,7 @@
       "actualResult": "created a new module under TK Portal",
       "commentsSample": "Sub Task:\r\nMRCPH - Leave Carry Over Reports Frontend Setup\r\nMRCPH - Leave Carry Over Reports Backend Setup\r\nMRCPH - Leave Carry Over Reports Filter Employee\r\nMRCPH - Leave Carry Over Reports Filter Department\r\nMRCPH - Leave Carry Over Reports Filter Leave Type \r\nMRCPH - Leave Carry Over Reports Filter Year\r\nMRCPH - Leave Carry Over Reports Export",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL105",
         "Properties": "MRCPH",
@@ -4495,7 +4495,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL106",
         "Properties": "MRCPH",
@@ -4537,7 +4537,7 @@
       "daysPending": "168",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL107",
         "Properties": "MRCPH",
@@ -4579,7 +4579,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL108",
         "Properties": "MRCPH",
@@ -4621,7 +4621,7 @@
       "daysPending": "168",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL109",
         "Properties": "MRCPH",
@@ -4663,7 +4663,7 @@
       "daysPending": "168",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL110",
         "Properties": "MRCPH",
@@ -4705,7 +4705,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL111",
         "Properties": "MRCPH",
@@ -4747,7 +4747,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL112",
         "Properties": "MRCPH",
@@ -4789,7 +4789,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL113",
         "Properties": "MRCPH",
@@ -4831,7 +4831,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL114",
         "Properties": "MRCPH",
@@ -4873,7 +4873,7 @@
       "daysPending": "167",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL115",
         "Properties": "MRCPH",
@@ -4915,7 +4915,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL116",
         "Properties": "MRCPH",
@@ -4957,7 +4957,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL117",
         "Properties": "MRCPH",
@@ -5001,7 +5001,7 @@
       "actualResult": "Created a new module under TK Portal for Leave Usage viewing",
       "commentsSample": "MRCPH - TK Portal Leave Usage Report - Frontend Setup \r\nMRCPH - TK Portal Leave Usage Report - Backend Setup \r\nMRCPH - TK Portal Leave Usage Report - Filter \r\nMRCPH - TK Portal Leave Usage Report - Export",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL118",
         "Properties": "MRCPH",
@@ -5045,7 +5045,7 @@
       "actualResult": "Created a new module under Payroll Portal for Leave Usage viewing",
       "commentsSample": "MRCPH - Payroll Portal Leave Usage Report - Frontend Setup \r\nMRCPH - Payroll Portal Leave Usage Report - Backend Setup \r\nMRCPH - Payroll Portal Leave Usage Report - Filter \r\nMRCPH - Payroll Portal Leave Usage Report - Export",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL119",
         "Properties": "MRCPH",
@@ -5087,7 +5087,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL120",
         "Properties": "MRCPH",
@@ -5129,7 +5129,7 @@
       "daysPending": "161",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL121",
         "Properties": "MRCPH",
@@ -5172,7 +5172,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "Modified index.html (DSR)",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL122",
         "Properties": "MRCPH",
@@ -5215,7 +5215,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modiifed dailyschedulereport.php and added conditions on the filter",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL123",
         "Properties": "MRCPH",
@@ -5257,7 +5257,7 @@
       "daysPending": "5",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL124",
         "Properties": "MRCPH",
@@ -5299,7 +5299,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL125",
         "Properties": "MRCPH",
@@ -5341,7 +5341,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL126",
         "Properties": "MRCPH",
@@ -5383,7 +5383,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL127",
         "Properties": "MRCPH",
@@ -5425,7 +5425,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL128",
         "Properties": "MRCPH",
@@ -5467,7 +5467,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL129",
         "Properties": "MRCPH",
@@ -5509,7 +5509,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL130",
         "Properties": "MRCPH",
@@ -5551,7 +5551,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL131",
         "Properties": "MRCPH",
@@ -5593,7 +5593,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL132",
         "Properties": "MRCPH",
@@ -5635,7 +5635,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL133",
         "Properties": "MRCPH",
@@ -5677,7 +5677,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL134",
         "Properties": "MRCPH",
@@ -5719,7 +5719,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL135",
         "Properties": "MRCPH",
@@ -5761,7 +5761,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL136",
         "Properties": "MRCPH",
@@ -5803,7 +5803,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL137",
         "Properties": "MRCPH",
@@ -5845,7 +5845,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL138",
         "Properties": "MRCPH",
@@ -5887,7 +5887,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL139",
         "Properties": "MRCPH",
@@ -5929,7 +5929,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL140",
         "Properties": "MRCPH",
@@ -5971,7 +5971,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL141",
         "Properties": "MRCPH",
@@ -6013,7 +6013,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL142",
         "Properties": "MRCPH",
@@ -6055,7 +6055,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL143",
         "Properties": "MRCPH",
@@ -6097,7 +6097,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL144",
         "Properties": "MRCPH",
@@ -6139,7 +6139,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL145",
         "Properties": "MRCPH",
@@ -6181,7 +6181,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL146",
         "Properties": "MRCPH",
@@ -6223,7 +6223,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL147",
         "Properties": "MRCPH",
@@ -6265,7 +6265,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL148",
         "Properties": "MRCPH",
@@ -6307,7 +6307,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL149",
         "Properties": "MRCPH",
@@ -6349,7 +6349,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL150",
         "Properties": "MRCPH",
@@ -6391,7 +6391,7 @@
       "daysPending": "15",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL151",
         "Properties": "MRCPH",
@@ -6433,7 +6433,7 @@
       "daysPending": "0",
       "createdBy": "Hazel Salapa",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL152",
         "Properties": "MRCPH",
@@ -6476,7 +6476,7 @@
       "createdBy": "Hazel Salapa",
       "actualResult": "modified dailyschedulereport.php for the addtiional conditions",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL153",
         "Properties": "MRCPH",
@@ -6519,7 +6519,7 @@
       "createdBy": "Maicel Oliva",
       "actualResult": "modified update.php to change the conditions for function insertInfo regarding the tick boxes",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL154",
         "Properties": "MRCPH",
@@ -6562,7 +6562,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified view\\admin\\emp\\app\\leaves\\index.html",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL155",
         "Properties": "MRCPH",
@@ -6605,7 +6605,7 @@
       "createdBy": "Maicel Oliva",
       "actualResult": "modified update.php to add idlvl for function insertInfo",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL156",
         "Properties": "MRCPH",
@@ -6647,7 +6647,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL157",
         "Properties": "MRCPH",
@@ -6689,7 +6689,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL158",
         "Properties": "MRCPH",
@@ -6732,7 +6732,7 @@
       "createdBy": "Maicel Oliva",
       "actualResult": "modifed hireEmployeesExport.php to add the UTF-8 BOM",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL159",
         "Properties": "MRCPH",
@@ -6774,7 +6774,7 @@
       "daysPending": "153",
       "createdBy": "Maricris Deleña",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL160",
         "Properties": "MRCPH",
@@ -6816,7 +6816,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL161",
         "Properties": "MRCPH",
@@ -6859,7 +6859,7 @@
       "createdBy": "Maicel Oliva",
       "actualResult": "confirmed no bugs on dev side",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL162",
         "Properties": "MRCPH",
@@ -6902,7 +6902,7 @@
       "createdBy": "Maicel Oliva",
       "commentsSample": "Sub Task:\nMRCPH - MNG Portal - Comprehensive Information: Managers view of the employees in which they are under should be based on their hierarchy\nMRCPH - MNG Portal - Comprehensive Information Timesheet Details Fix Pagination",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL163",
         "Properties": "MRCPH",
@@ -6944,7 +6944,7 @@
       "daysPending": "11",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL164",
         "Properties": "MRCPH",
@@ -6987,7 +6987,7 @@
       "createdBy": "Maicel Oliva",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL165",
         "Properties": "MRCPH",
@@ -7029,7 +7029,7 @@
       "daysPending": "10",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL166",
         "Properties": "MRCPH",
@@ -7071,7 +7071,7 @@
       "daysPending": "11",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL167",
         "Properties": "MRCPH",
@@ -7113,7 +7113,7 @@
       "daysPending": "7",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL168",
         "Properties": "MRCPH",
@@ -7155,7 +7155,7 @@
       "daysPending": "7",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL169",
         "Properties": "MRCPH",
@@ -7197,7 +7197,7 @@
       "daysPending": "7",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL170",
         "Properties": "MRCPH",
@@ -7239,7 +7239,7 @@
       "daysPending": "148",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL171",
         "Properties": "MRCPH",
@@ -7281,7 +7281,7 @@
       "daysPending": "148",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL172",
         "Properties": "MRCPH",
@@ -7324,7 +7324,7 @@
       "createdBy": "Maicel Oliva",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL173",
         "Properties": "MRCPH",
@@ -7367,7 +7367,7 @@
       "createdBy": "Maicel Oliva",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL174",
         "Properties": "MRCPH",
@@ -7410,7 +7410,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL175",
         "Properties": "MRCPH",
@@ -7453,7 +7453,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL176",
         "Properties": "MRCPH",
@@ -7496,7 +7496,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL177",
         "Properties": "MRCPH",
@@ -7539,7 +7539,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL178",
         "Properties": "MRCPH",
@@ -7582,7 +7582,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL179",
         "Properties": "MRCPH",
@@ -7625,7 +7625,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL180",
         "Properties": "MRCPH",
@@ -7668,7 +7668,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL181",
         "Properties": "MRCPH",
@@ -7711,7 +7711,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL182",
         "Properties": "MRCPH",
@@ -7754,7 +7754,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL183",
         "Properties": "MRCPH",
@@ -7797,7 +7797,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL184",
         "Properties": "MRCPH",
@@ -7840,7 +7840,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL185",
         "Properties": "MRCPH",
@@ -7883,7 +7883,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL186",
         "Properties": "MRCPH",
@@ -7926,7 +7926,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL187",
         "Properties": "MRCPH",
@@ -7969,7 +7969,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL188",
         "Properties": "MRCPH",
@@ -8012,7 +8012,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL189",
         "Properties": "MRCPH",
@@ -8055,7 +8055,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL190",
         "Properties": "MRCPH",
@@ -8098,7 +8098,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL191",
         "Properties": "MRCPH",
@@ -8141,7 +8141,7 @@
       "createdBy": "",
       "actualResult": "Cancelled by should be the name of the user who accessed HR portal and cancelled the form",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL192",
         "Properties": "MRCPH",
@@ -8184,7 +8184,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL193",
         "Properties": "MRCPH",
@@ -8227,7 +8227,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL194",
         "Properties": "MRCPH",
@@ -8270,7 +8270,7 @@
       "createdBy": "",
       "actualResult": "Cancelled by should be the name of the user who accessed HR portal and cancelled the form",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL195",
         "Properties": "MRCPH",
@@ -8313,7 +8313,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL196",
         "Properties": "MRCPH",
@@ -8356,7 +8356,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL197",
         "Properties": "MRCPH",
@@ -8399,7 +8399,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL198",
         "Properties": "MRCPH",
@@ -8442,7 +8442,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL199",
         "Properties": "MRCPH",
@@ -8485,7 +8485,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL200",
         "Properties": "MRCPH",
@@ -8528,7 +8528,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL201",
         "Properties": "MRCPH",
@@ -8571,7 +8571,7 @@
       "createdBy": "",
       "actualResult": "2026-07-16 11:16AM: Ready for testing on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL202",
         "Properties": "MRCPH",
@@ -8614,7 +8614,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "Modifiied create and create2.php as well as empportal_utils.php to centralize traps for both portal",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL203",
         "Properties": "MRCPH",
@@ -8657,7 +8657,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "fixed bug: rd holiday not reflected",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL204",
         "Properties": "MRCPH",
@@ -8699,7 +8699,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL205",
         "Properties": "MRCPH",
@@ -8741,7 +8741,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL206",
         "Properties": "MRCPH",
@@ -8783,7 +8783,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL207",
         "Properties": "MRCPH",
@@ -8826,7 +8826,7 @@
       "createdBy": "Maicel Oliva",
       "actualResult": "modified html file that holds the headers",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL208",
         "Properties": "MRCPH",
@@ -8868,7 +8868,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL209",
         "Properties": "MRCPH",
@@ -8911,7 +8911,7 @@
       "createdBy": "Maicel Oliva",
       "actualResult": "modified corresponding html, php, and js controllers for each tk application",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL210",
         "Properties": "MRCPH",
@@ -8954,7 +8954,7 @@
       "createdBy": "Maicel Oliva",
       "actualResult": "modified corresponding html, php, and js controllers for each tk application",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL211",
         "Properties": "MRCPH",
@@ -8997,7 +8997,7 @@
       "createdBy": "Maicel Oliva",
       "actualResult": "modified corresponding html, php, and js controllers for each tk application",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL212",
         "Properties": "MRCPH",
@@ -9040,7 +9040,7 @@
       "createdBy": "Maicel Oliva",
       "actualResult": "modified corresponding html, php, and js controllers for each tk application",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL213",
         "Properties": "MRCPH",
@@ -9083,7 +9083,7 @@
       "createdBy": "Maicel Oliva",
       "actualResult": "modified corresponding html, php, and js controllers for each tk application",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL214",
         "Properties": "MRCPH",
@@ -9126,7 +9126,7 @@
       "createdBy": "Maicel Oliva",
       "actualResult": "modified corresponding html, php, and js controllers for each tk application",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL215",
         "Properties": "MRCPH",
@@ -9169,7 +9169,7 @@
       "createdBy": "Maicel Oliva",
       "actualResult": "2026-07-31: Test it on .19",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL216",
         "Properties": "MRCPH",
@@ -9212,7 +9212,7 @@
       "createdBy": "Maicel Oliva",
       "actualResult": "adjusted HRReportController.js to re-arrange columns",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL217",
         "Properties": "MRCPH",
@@ -9255,7 +9255,7 @@
       "createdBy": "Maicel Oliva",
       "actualResult": "modified getAccountLeaves function",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL218",
         "Properties": "MRCPH",
@@ -9298,7 +9298,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "deployed as per Dev; QA should need to validate",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL219",
         "Properties": "MRCPH",
@@ -9341,7 +9341,7 @@
       "createdBy": "Maicel Oliva",
       "actualResult": "Need to get actual data on timesheet",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL220",
         "Properties": "MRCPH",
@@ -9384,7 +9384,7 @@
       "createdBy": "Maicel Oliva",
       "actualResult": "modified empportal_utils.php to modify the traps",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL221",
         "Properties": "MRCPH",
@@ -9427,7 +9427,7 @@
       "createdBy": "Maicel Oliva",
       "actualResult": "modified empportal_utils.php to modify the traps",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL222",
         "Properties": "MRCPH",
@@ -9470,7 +9470,7 @@
       "createdBy": "Hazel Salapa",
       "actualResult": "need to provide CRF",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL223",
         "Properties": "MRCPH",
@@ -9512,7 +9512,7 @@
       "daysPending": "2",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL224",
         "Properties": "MRCPH",
@@ -9555,7 +9555,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modifed tbltimeleaves row for empty \"approver1\"",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL225",
         "Properties": "MRCPH",
@@ -9598,7 +9598,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "created a function in emp portal utils php file to prevent the application from proceeding if approver1 is empty",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL226",
         "Properties": "MRCPH",
@@ -9641,7 +9641,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "created a function in emp portal utils php file to prevent the application from proceeding if approver1 is empty",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL227",
         "Properties": "MRCPH",
@@ -9684,7 +9684,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "created a function in emp portal utils php file to prevent the application from proceeding if approver1 is empty",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL228",
         "Properties": "MRCPH",
@@ -9727,7 +9727,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "created a function in emp portal utils php file to prevent the application from proceeding if approver1 is empty",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL229",
         "Properties": "MRCPH",
@@ -9770,7 +9770,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "created a function in emp portal utils php file to prevent the application from proceeding if approver1 is empty",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL230",
         "Properties": "MRCPH",
@@ -9813,7 +9813,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "created a function in emp portal utils php file to prevent the application from proceeding if approver1 is empty",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL231",
         "Properties": "MRCPH",
@@ -9855,7 +9855,7 @@
       "daysPending": "9",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL232",
         "Properties": "MRCPH",
@@ -9897,7 +9897,7 @@
       "daysPending": "2",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL233",
         "Properties": "MRCPH",
@@ -9939,7 +9939,7 @@
       "daysPending": "8",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL234",
         "Properties": "MRCPH",
@@ -9981,7 +9981,7 @@
       "daysPending": "8",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL235",
         "Properties": "MRCPH",
@@ -10023,7 +10023,7 @@
       "daysPending": "8",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL236",
         "Properties": "MRCPH",
@@ -10065,7 +10065,7 @@
       "daysPending": "8",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL237",
         "Properties": "MRCPH",
@@ -10107,7 +10107,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL238",
         "Properties": "MRCPH",
@@ -10149,7 +10149,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL239",
         "Properties": "MRCPH",
@@ -10191,7 +10191,7 @@
       "daysPending": "6",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL240",
         "Properties": "MRCPH",
@@ -10234,7 +10234,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "Waiting for client",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL241",
         "Properties": "MRCPH",
@@ -10276,7 +10276,7 @@
       "daysPending": "10",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL242",
         "Properties": "MRCPH",
@@ -10319,7 +10319,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified tblbunits and its idhead. Used the helper function for resolution center and attendance today for the unit - child unit fetch",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL243",
         "Properties": "MRCPH",
@@ -10362,7 +10362,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified tblbunits and its idhead. Used the helper function for resolution center and attendance today for the unit - child unit fetch",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL244",
         "Properties": "MRCPH",
@@ -10405,7 +10405,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified tblbunits and its idhead. Used the helper function for resolution center and attendance today for the unit - child unit fetch",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL245",
         "Properties": "MRCPH",
@@ -10448,7 +10448,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified tblbunits and its idhead. Used the helper function for resolution center and attendance today for the unit - child unit fetch",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL246",
         "Properties": "MRCPH",
@@ -10491,7 +10491,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified tblbunits and its idhead. Used the helper function for resolution center and attendance today for the unit - child unit fetch",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL247",
         "Properties": "MRCPH",
@@ -10534,7 +10534,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified tblbunits and its idhead. Used the helper function for resolution center and attendance today for the unit - child unit fetch",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL248",
         "Properties": "MRCPH",
@@ -10577,7 +10577,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified tblbunits and its idhead. Used the helper function for resolution center and attendance today for the unit - child unit fetch",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL249",
         "Properties": "MRCPH",
@@ -10619,7 +10619,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL250",
         "Properties": "MRCPH",
@@ -10661,7 +10661,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL251",
         "Properties": "MRCPH",
@@ -10703,7 +10703,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL252",
         "Properties": "MRCPH",
@@ -10745,7 +10745,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL253",
         "Properties": "MRCPH",
@@ -10787,7 +10787,7 @@
       "daysPending": "1",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL254",
         "Properties": "MRCPH",
@@ -10829,7 +10829,7 @@
       "daysPending": "1",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL255",
         "Properties": "MRCPH",
@@ -10871,7 +10871,7 @@
       "daysPending": "1",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL256",
         "Properties": "MRCPH",
@@ -10913,7 +10913,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL257",
         "Properties": "MRCPH",
@@ -10955,7 +10955,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL258",
         "Properties": "MRCPH",
@@ -10997,7 +10997,7 @@
       "daysPending": "28",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL955",
         "Properties": "MRCPH",
@@ -11039,7 +11039,7 @@
       "daysPending": "0",
       "createdBy": "Maicel Oliva",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL260",
         "Properties": "MRCPH",
@@ -11081,7 +11081,7 @@
       "daysPending": "4",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL261",
         "Properties": "MRCPH",
@@ -11123,7 +11123,7 @@
       "daysPending": "28",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL262",
         "Properties": "MRCPH",
@@ -11165,7 +11165,7 @@
       "daysPending": "3",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL263",
         "Properties": "MRCPH",
@@ -11207,7 +11207,7 @@
       "daysPending": "27",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL264",
         "Properties": "MRCPH",
@@ -11249,7 +11249,7 @@
       "daysPending": "27",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL265",
         "Properties": "MRCPH",
@@ -11292,7 +11292,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "Client decided to proceed with the changes",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL265",
         "Properties": "MRCPH",
@@ -11334,7 +11334,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL267",
         "Properties": "MRCPH",
@@ -11376,7 +11376,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL268",
         "Properties": "MRCPH",
@@ -11418,7 +11418,7 @@
       "daysPending": "3",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL269",
         "Properties": "MRCPH",
@@ -11460,7 +11460,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL270",
         "Properties": "MRCPH",
@@ -11502,7 +11502,7 @@
       "daysPending": "1",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL271",
         "Properties": "MRCPH",
@@ -11544,7 +11544,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL272",
         "Properties": "MRCPH",
@@ -11586,7 +11586,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL273",
         "Properties": "MRCPH",
@@ -11628,7 +11628,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL274",
         "Properties": "MRCPH",
@@ -11670,7 +11670,7 @@
       "daysPending": "71",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL275",
         "Properties": "MRCPH",
@@ -11712,7 +11712,7 @@
       "daysPending": "71",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL276",
         "Properties": "MRCPH",
@@ -11755,7 +11755,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified source to exclude resigned employee",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL277",
         "Properties": "MRCPH",
@@ -11798,7 +11798,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified source to exclude resigned employee",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL278",
         "Properties": "MRCPH",
@@ -11840,7 +11840,7 @@
       "daysPending": "8",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL279",
         "Properties": "MRCPH",
@@ -11882,7 +11882,7 @@
       "daysPending": "7",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL280",
         "Properties": "MRCPH",
@@ -11924,7 +11924,7 @@
       "daysPending": "7",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL281",
         "Properties": "MRCPH",
@@ -11967,7 +11967,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified approver matrix module",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL282",
         "Properties": "MRCPH",
@@ -12010,7 +12010,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified approver matrix module",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL283",
         "Properties": "MRCPH",
@@ -12053,7 +12053,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified approver matrix module",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL284",
         "Properties": "MRCPH",
@@ -12096,7 +12096,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified approver matrix module",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL285",
         "Properties": "MRCPH",
@@ -12139,7 +12139,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified approver matrix module",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL286",
         "Properties": "MRCPH",
@@ -12182,7 +12182,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified approver matrix module",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL287",
         "Properties": "MRCPH",
@@ -12224,7 +12224,7 @@
       "daysPending": "6",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL288",
         "Properties": "MRCPH",
@@ -12266,7 +12266,7 @@
       "daysPending": "6",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL289",
         "Properties": "MRCPH",
@@ -12309,7 +12309,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified approver matrix module",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL290",
         "Properties": "MRCPH",
@@ -12351,7 +12351,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL291",
         "Properties": "MRCPH",
@@ -12393,7 +12393,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL292",
         "Properties": "MRCPH",
@@ -12435,7 +12435,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL293",
         "Properties": "MRCPH",
@@ -12477,7 +12477,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL294",
         "Properties": "MRCPH",
@@ -12519,7 +12519,7 @@
       "daysPending": "17",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL295",
         "Properties": "MRCPH",
@@ -12561,7 +12561,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL296",
         "Properties": "MRCPH",
@@ -12604,7 +12604,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified existing filter",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL297",
         "Properties": "MRCPH",
@@ -12647,7 +12647,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "adjusted the existing validation from 2 days to 1 day",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL298",
         "Properties": "MRCPH",
@@ -12689,7 +12689,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL299",
         "Properties": "MRCPH",
@@ -12731,7 +12731,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL300",
         "Properties": "MRCPH",
@@ -12773,7 +12773,7 @@
       "daysPending": "1",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL301",
         "Properties": "MRCPH",
@@ -12815,7 +12815,7 @@
       "daysPending": "1",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL302",
         "Properties": "MRCPH",
@@ -12857,7 +12857,7 @@
       "daysPending": "1",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL303",
         "Properties": "MRCPH",
@@ -12899,7 +12899,7 @@
       "daysPending": "11",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL304",
         "Properties": "MRCPH",
@@ -12941,7 +12941,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL305",
         "Properties": "MRCPH",
@@ -12983,7 +12983,7 @@
       "daysPending": "8",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL306",
         "Properties": "MRCPH",
@@ -13025,7 +13025,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL307",
         "Properties": "MRCPH",
@@ -13067,7 +13067,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL308",
         "Properties": "MRCPH",
@@ -13109,7 +13109,7 @@
       "daysPending": "5",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL309",
         "Properties": "MRCPH",
@@ -13151,7 +13151,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL310",
         "Properties": "MRCPH",
@@ -13193,7 +13193,7 @@
       "daysPending": "1",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL311",
         "Properties": "MRCPH",
@@ -13235,7 +13235,7 @@
       "daysPending": "1",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL312",
         "Properties": "MRCPH",
@@ -13278,7 +13278,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "added extra trap in approve.php",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL313",
         "Properties": "MRCPH",
@@ -13321,7 +13321,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified existing trap to bypass for HR Portal",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL314",
         "Properties": "MRCPH",
@@ -13363,7 +13363,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL315",
         "Properties": "MRCPH",
@@ -13405,7 +13405,7 @@
       "daysPending": "4",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL316",
         "Properties": "MRCPH",
@@ -13447,7 +13447,7 @@
       "daysPending": "4",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL317",
         "Properties": "MRCPH",
@@ -13489,7 +13489,7 @@
       "daysPending": "3",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL318",
         "Properties": "MRCPH",
@@ -13532,7 +13532,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "added new preference",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL319",
         "Properties": "MRCPH",
@@ -13574,7 +13574,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL320",
         "Properties": "MRCPH",
@@ -13616,7 +13616,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL321",
         "Properties": "MRCPH",
@@ -13659,7 +13659,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified existing leave modal under filing in behalf",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL322",
         "Properties": "MRCPH",
@@ -13702,7 +13702,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified existing trap",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL323",
         "Properties": "MRCPH",
@@ -13744,7 +13744,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL324",
         "Properties": "MRCPH",
@@ -13786,7 +13786,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL325",
         "Properties": "MRCPH",
@@ -13829,7 +13829,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "adjusted through backend",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL326",
         "Properties": "MRCPH",
@@ -13871,7 +13871,7 @@
       "daysPending": "1",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL327",
         "Properties": "MRCPH",
@@ -13913,7 +13913,7 @@
       "daysPending": "1",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL328",
         "Properties": "MRCPH",
@@ -13955,7 +13955,7 @@
       "daysPending": "1",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL329",
         "Properties": "MRCPH",
@@ -13997,7 +13997,7 @@
       "daysPending": "1",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL330",
         "Properties": "MRCPH",
@@ -14039,7 +14039,7 @@
       "daysPending": "5",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL331",
         "Properties": "MRCPH",
@@ -14081,7 +14081,7 @@
       "daysPending": "1",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL332",
         "Properties": "MRCPH",
@@ -14123,7 +14123,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL333",
         "Properties": "MRCPH",
@@ -14165,7 +14165,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL334",
         "Properties": "MRCPH",
@@ -14207,7 +14207,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL335",
         "Properties": "MRCPH",
@@ -14249,7 +14249,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL336",
         "Properties": "MRCPH",
@@ -14291,7 +14291,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL337",
         "Properties": "MRCPH",
@@ -14333,7 +14333,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL338",
         "Properties": "MRCPH",
@@ -14375,7 +14375,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL339",
         "Properties": "MRCPH",
@@ -14417,7 +14417,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL340",
         "Properties": "MRCPH",
@@ -14459,7 +14459,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL341",
         "Properties": "MRCPH",
@@ -14501,7 +14501,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL342",
         "Properties": "MRCPH",
@@ -14543,7 +14543,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL343",
         "Properties": "MRCPH",
@@ -14585,7 +14585,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL344",
         "Properties": "MRCPH",
@@ -14627,7 +14627,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL345",
         "Properties": "MRCPH",
@@ -14669,7 +14669,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL346",
         "Properties": "MRCPH",
@@ -14711,7 +14711,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL347",
         "Properties": "MRCPH",
@@ -14753,7 +14753,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL348",
         "Properties": "MRCPH",
@@ -14795,7 +14795,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL349",
         "Properties": "MRCPH",
@@ -14837,7 +14837,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL350",
         "Properties": "MRCPH",
@@ -14880,7 +14880,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "adjusted validation to update salary history",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL351",
         "Properties": "MRCPH",
@@ -14923,7 +14923,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "adjusted create2.php to pass correct parameters",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL352",
         "Properties": "MRCPH",
@@ -14965,7 +14965,7 @@
       "daysPending": "1",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL353",
         "Properties": "MRCPH",
@@ -15007,7 +15007,7 @@
       "daysPending": "8",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL354",
         "Properties": "MRCPH",
@@ -15049,7 +15049,7 @@
       "daysPending": "1",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL355",
         "Properties": "MRCPH",
@@ -15092,7 +15092,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "removed EDO option and added \"guards\"",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL356",
         "Properties": "MRCPH",
@@ -15134,7 +15134,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL357",
         "Properties": "MRCPH",
@@ -15176,7 +15176,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL358",
         "Properties": "MRCPH",
@@ -15218,7 +15218,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL359",
         "Properties": "MRCPH",
@@ -15260,7 +15260,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL360",
         "Properties": "MRCPH",
@@ -15302,7 +15302,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL361",
         "Properties": "MRCPH",
@@ -15344,7 +15344,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL362",
         "Properties": "MRCPH",
@@ -15386,7 +15386,7 @@
       "daysPending": "6",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL363",
         "Properties": "MRCPH",
@@ -15428,7 +15428,7 @@
       "daysPending": "6",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL364",
         "Properties": "MRCPH",
@@ -15471,7 +15471,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "adjusted classification search to exclude child units",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL365",
         "Properties": "MRCPH",
@@ -15513,7 +15513,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL366",
         "Properties": "MRCPH",
@@ -15555,7 +15555,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL367",
         "Properties": "MRCPH",
@@ -15597,7 +15597,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL368",
         "Properties": "MRCPH",
@@ -15639,7 +15639,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL369",
         "Properties": "MRCPH",
@@ -15681,7 +15681,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL370",
         "Properties": "MRCPH",
@@ -15723,7 +15723,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL371",
         "Properties": "MRCPH",
@@ -15765,7 +15765,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL372",
         "Properties": "MRCPH",
@@ -15807,7 +15807,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL373",
         "Properties": "MRCPH",
@@ -15849,7 +15849,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL374",
         "Properties": "MRCPH",
@@ -15891,7 +15891,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL375",
         "Properties": "MRCPH",
@@ -15933,7 +15933,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL376",
         "Properties": "MRCPH",
@@ -15975,7 +15975,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL377",
         "Properties": "MRCPH",
@@ -16017,7 +16017,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL378",
         "Properties": "MRCPH",
@@ -16059,7 +16059,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL379",
         "Properties": "MRCPH",
@@ -16101,7 +16101,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL380",
         "Properties": "MRCPH",
@@ -16143,7 +16143,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL381",
         "Properties": "MRCPH",
@@ -16185,7 +16185,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL382",
         "Properties": "MRCPH",
@@ -16227,7 +16227,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL383",
         "Properties": "MRCPH",
@@ -16269,7 +16269,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL384",
         "Properties": "MRCPH",
@@ -16311,7 +16311,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL385",
         "Properties": "MRCPH",
@@ -16353,7 +16353,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL386",
         "Properties": "MRCPH",
@@ -16395,7 +16395,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL387",
         "Properties": "MRCPH",
@@ -16437,7 +16437,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL388",
         "Properties": "MRCPH",
@@ -16479,7 +16479,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL389",
         "Properties": "MRCPH",
@@ -16521,7 +16521,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL390",
         "Properties": "MRCPH",
@@ -16563,7 +16563,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL391",
         "Properties": "MRCPH",
@@ -16605,7 +16605,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL392",
         "Properties": "MRCPH",
@@ -16647,7 +16647,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL393",
         "Properties": "MRCPH",
@@ -16689,7 +16689,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL394",
         "Properties": "MRCPH",
@@ -16731,7 +16731,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL395",
         "Properties": "MRCPH",
@@ -16773,7 +16773,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL396",
         "Properties": "MRCPH",
@@ -16815,7 +16815,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL397",
         "Properties": "MRCPH",
@@ -16857,7 +16857,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL398",
         "Properties": "MRCPH",
@@ -16899,7 +16899,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL399",
         "Properties": "MRCPH",
@@ -16941,7 +16941,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL400",
         "Properties": "MRCPH",
@@ -16983,7 +16983,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL401",
         "Properties": "MRCPH",
@@ -17025,7 +17025,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL402",
         "Properties": "MRCPH",
@@ -17067,7 +17067,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL403",
         "Properties": "MRCPH",
@@ -17109,7 +17109,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL404",
         "Properties": "MRCPH",
@@ -17151,7 +17151,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL405",
         "Properties": "MRCPH",
@@ -17193,7 +17193,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL406",
         "Properties": "MRCPH",
@@ -17235,7 +17235,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL407",
         "Properties": "MRCPH",
@@ -17277,7 +17277,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL408",
         "Properties": "MRCPH",
@@ -17319,7 +17319,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL409",
         "Properties": "MRCPH",
@@ -17361,7 +17361,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL410",
         "Properties": "MRCPH",
@@ -17403,7 +17403,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL411",
         "Properties": "MRCPH",
@@ -17445,7 +17445,7 @@
       "daysPending": "5",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL412",
         "Properties": "MRCPH",
@@ -17487,7 +17487,7 @@
       "daysPending": "19",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL413",
         "Properties": "MRCPH",
@@ -17529,7 +17529,7 @@
       "daysPending": "18",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL414",
         "Properties": "MRCPH",
@@ -17571,7 +17571,7 @@
       "daysPending": "19",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL415",
         "Properties": "MRCPH",
@@ -17613,7 +17613,7 @@
       "daysPending": "16",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL416",
         "Properties": "MRCPH",
@@ -17655,7 +17655,7 @@
       "daysPending": "15",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL417",
         "Properties": "MRCPH",
@@ -17697,7 +17697,7 @@
       "daysPending": "1",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL418",
         "Properties": "MRCPH",
@@ -17739,7 +17739,7 @@
       "daysPending": "15",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL419",
         "Properties": "MRCPH",
@@ -17781,7 +17781,7 @@
       "daysPending": "15",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL420",
         "Properties": "MRCPH",
@@ -17823,7 +17823,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL421",
         "Properties": "MRCPH",
@@ -17865,7 +17865,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL422",
         "Properties": "MRCPH",
@@ -17907,7 +17907,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL423",
         "Properties": "MRCPH",
@@ -17950,7 +17950,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "Cancelled by should be the name of the HR who cancelled the application",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL424",
         "Properties": "MRCPH",
@@ -17993,7 +17993,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "Cancelled by should be the name of the HR who cancelled the application",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL425",
         "Properties": "MRCPH",
@@ -18036,7 +18036,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "Cancelled by should be the name of the HR who cancelled the application",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL426",
         "Properties": "MRCPH",
@@ -18079,7 +18079,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "Cancelled by should be the name of the HR who cancelled the application",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL427",
         "Properties": "MRCPH",
@@ -18122,7 +18122,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "Cancelled by should be the name of the HR who cancelled the application",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL428",
         "Properties": "MRCPH",
@@ -18165,7 +18165,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified controller and display to add two new columns",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL429",
         "Properties": "MRCPH",
@@ -18208,7 +18208,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified controller and display to add two new columns",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL430",
         "Properties": "MRCPH",
@@ -18251,7 +18251,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified controller and display to add two new columns",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL431",
         "Properties": "MRCPH",
@@ -18294,7 +18294,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified controller and display to add two new columns",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL432",
         "Properties": "MRCPH",
@@ -18336,7 +18336,7 @@
       "daysPending": "7",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL433",
         "Properties": "MRCPH",
@@ -18378,7 +18378,7 @@
       "daysPending": "7",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL434",
         "Properties": "MRCPH",
@@ -18420,7 +18420,7 @@
       "daysPending": "14",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL435",
         "Properties": "MRCPH",
@@ -18463,7 +18463,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "Same problem",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL436",
         "Properties": "MRCPH",
@@ -18505,7 +18505,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL437",
         "Properties": "MRCPH",
@@ -18547,7 +18547,7 @@
       "daysPending": "13",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL438",
         "Properties": "MRCPH",
@@ -18590,7 +18590,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "adjusted fetching, please stress test possible scenarios and shifts",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL439",
         "Properties": "MRCPH",
@@ -18633,7 +18633,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "adjusted fetching, please stress test possible scenarios and shifts",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL440",
         "Properties": "MRCPH",
@@ -18675,7 +18675,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL441",
         "Properties": "MRCPH",
@@ -18717,7 +18717,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL442",
         "Properties": "MRCPH",
@@ -18759,7 +18759,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL443",
         "Properties": "MRCPH",
@@ -18801,7 +18801,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL444",
         "Properties": "MRCPH",
@@ -18843,7 +18843,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL445",
         "Properties": "MRCPH",
@@ -18885,7 +18885,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL446",
         "Properties": "MRCPH",
@@ -18927,7 +18927,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL447",
         "Properties": "MRCPH",
@@ -18969,7 +18969,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL448",
         "Properties": "MRCPH",
@@ -19011,7 +19011,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL449",
         "Properties": "MRCPH",
@@ -19053,7 +19053,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL450",
         "Properties": "MRCPH",
@@ -19095,7 +19095,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL451",
         "Properties": "MRCPH",
@@ -19137,7 +19137,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL452",
         "Properties": "MRCPH",
@@ -19179,7 +19179,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL453",
         "Properties": "MRCPH",
@@ -19221,7 +19221,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL454",
         "Properties": "MRCPH",
@@ -19263,7 +19263,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL455",
         "Properties": "MRCPH",
@@ -19305,7 +19305,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL456",
         "Properties": "MRCPH",
@@ -19347,7 +19347,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL457",
         "Properties": "MRCPH",
@@ -19389,7 +19389,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL458",
         "Properties": "MRCPH",
@@ -19431,7 +19431,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL459",
         "Properties": "MRCPH",
@@ -19473,7 +19473,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL460",
         "Properties": "MRCPH",
@@ -19515,7 +19515,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL461",
         "Properties": "MRCPH",
@@ -19557,7 +19557,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL462",
         "Properties": "MRCPH",
@@ -19599,7 +19599,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL463",
         "Properties": "MRCPH",
@@ -19641,7 +19641,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL464",
         "Properties": "MRCPH",
@@ -19683,7 +19683,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL465",
         "Properties": "MRCPH",
@@ -19725,7 +19725,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL466",
         "Properties": "MRCPH",
@@ -19767,7 +19767,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL467",
         "Properties": "MRCPH",
@@ -19809,7 +19809,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL468",
         "Properties": "MRCPH",
@@ -19851,7 +19851,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL469",
         "Properties": "MRCPH",
@@ -19893,7 +19893,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL470",
         "Properties": "MRCPH",
@@ -19935,7 +19935,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL471",
         "Properties": "MRCPH",
@@ -19977,7 +19977,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL472",
         "Properties": "MRCPH",
@@ -20019,7 +20019,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL473",
         "Properties": "MRCPH",
@@ -20061,7 +20061,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL474",
         "Properties": "MRCPH",
@@ -20103,7 +20103,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL475",
         "Properties": "MRCPH",
@@ -20145,7 +20145,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL476",
         "Properties": "MRCPH",
@@ -20187,7 +20187,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL477",
         "Properties": "MRCPH",
@@ -20229,7 +20229,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL478",
         "Properties": "MRCPH",
@@ -20271,7 +20271,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL479",
         "Properties": "MRCPH",
@@ -20313,7 +20313,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL480",
         "Properties": "MRCPH",
@@ -20355,7 +20355,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL481",
         "Properties": "MRCPH",
@@ -20397,7 +20397,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL482",
         "Properties": "MRCPH",
@@ -20439,7 +20439,7 @@
       "daysPending": "",
       "createdBy": "",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL483",
         "Properties": "MRCPH",
@@ -20481,7 +20481,7 @@
       "daysPending": "",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL484",
         "Properties": "MRCPH",
@@ -20523,7 +20523,7 @@
       "daysPending": "7",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL485",
         "Properties": "MRCPH",
@@ -20565,7 +20565,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL486",
         "Properties": "MRCPH",
@@ -20608,7 +20608,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified existing view",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL487",
         "Properties": "MRCPH",
@@ -20651,7 +20651,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified existing view",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL488",
         "Properties": "MRCPH",
@@ -20694,7 +20694,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified existing view",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL489",
         "Properties": "MRCPH",
@@ -20737,7 +20737,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified existing view",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL490",
         "Properties": "MRCPH",
@@ -20780,7 +20780,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified existing view",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL491",
         "Properties": "MRCPH",
@@ -20823,7 +20823,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified existing view",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL492",
         "Properties": "MRCPH",
@@ -20866,7 +20866,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified existing view",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL493",
         "Properties": "MRCPH",
@@ -20908,7 +20908,7 @@
       "daysPending": "5",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL494",
         "Properties": "MRCPH",
@@ -20950,7 +20950,7 @@
       "daysPending": "5",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL495",
         "Properties": "MRCPH",
@@ -20993,7 +20993,7 @@
       "createdBy": "Vincent Coralde",
       "actualResult": "modified existing view",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL496",
         "Properties": "MRCPH",
@@ -21035,7 +21035,7 @@
       "daysPending": "5",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL497",
         "Properties": "MRCPH",
@@ -21077,7 +21077,7 @@
       "daysPending": "1",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL498",
         "Properties": "MRCPH",
@@ -21119,7 +21119,7 @@
       "daysPending": "0",
       "createdBy": "Vincent Coralde",
       "source": "google_sheet",
-      "importedAt": "2026-12-09T06:14:53.787Z",
+      "importedAt": "2026-12-09T06:29:52.100Z",
       "rawRow": {
         "Ticket ID": "MCPL499",
         "Properties": "MRCPH",

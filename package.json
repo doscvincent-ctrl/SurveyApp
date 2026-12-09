@@ -8,6 +8,7 @@
     "dev:server": "tsx watch server/index.ts",
     "dev:client": "vite",
     "build": "vite build && tsc --noEmit",
+    "prestart": "npm run build",
     "start": "tsx server/index.ts"
   },
   "dependencies": {

@@ -51,10 +51,8 @@ export function SurveyFormPage() {
   const [search, setSearch] = useState('');
   const [currentPage, setCurrentPage] = useState(1);
   const [pageSize, setPageSize] = useState(10);
-  const [manualMode, setManualMode] = useState(false);
 
   // Active ticket / form state
-  const [defaultMeta, setDefaultMeta] = useState<AppSettings['defaultMetadata'] | null>(null);
   const [activeTicket, setActiveTicket] = useState<TicketRecord | null>(null);
   const [existingResponseId, setExistingResponseId] = useState<string | null>(null);
   const [ticketLoading, setTicketLoading] = useState(false);
@@ -135,7 +133,6 @@ export function SurveyFormPage() {
       setPendingTickets(res.pendingTickets);
       setTotalReadyCount(res.totalReadyCount);
       setCompletedCount(res.completedCount);
-      setDefaultMeta(res.defaultMetadata);
     } catch (err) {
       setError((err as Error).message);
     } finally {
@@ -156,14 +153,12 @@ export function SurveyFormPage() {
       };
     }
 
-    setManualMode(false);
     setTicketLoading(true);
     setError(null);
     api
       .getSurveyTicket(ticketId)
       .then((res) => {
         if (!active) return;
-        setDefaultMeta(res.defaultMetadata);
         setActiveTicket(res.ticket);
         setExistingResponseId(res.alreadySubmitted ? res.existingResponseId : null);
         applyTicketToForm(res.ticket, res.defaultMetadata);
@@ -208,15 +203,7 @@ export function SurveyFormPage() {
     return filteredPending.slice(start, start + pageSize);
   }, [filteredPending, currentPage, pageSize]);
 
-  const handleOpenManualForm = () => {
-    setManualMode(true);
-    setActiveTicket(null);
-    setExistingResponseId(null);
-    applyTicketToForm(null, defaultMeta);
-  };
-
   const handleBackToPendingList = () => {
-    setManualMode(false);
     setSubmittedRecord(null);
     setError(null);
     if (ticketId) {
@@ -280,7 +267,7 @@ export function SurveyFormPage() {
   };
 
   // 1. CLIENT LANDING VIEW: Pending Tickets List for Review / Survey
-  if (!ticketId && !manualMode) {
+  if (!ticketId) {
     return (
       <div className="mx-auto max-w-5xl space-y-5">
         {/* Intro + Stats Card */}
@@ -328,13 +315,6 @@ export function SurveyFormPage() {
                 className="w-full rounded-lg border border-slate-300 pl-9 pr-3 py-2 text-sm focus:border-[#1B365D] focus:outline-hidden"
               />
             </div>
-            <button
-              type="button"
-              onClick={handleOpenManualForm}
-              className="text-xs font-semibold text-[#1B365D] hover:underline"
-            >
-              Submit feedback without selecting a ticket &rarr;
-            </button>
           </div>
         </section>
 
@@ -362,13 +342,6 @@ export function SurveyFormPage() {
                 ? 'Thank you for completing your reviews. There are currently no tickets awaiting feedback.'
                 : 'Try clearing your search filter or refreshing the ticket list.'}
             </p>
-            <button
-              type="button"
-              onClick={handleOpenManualForm}
-              className="mt-4 inline-flex items-center gap-1.5 rounded-lg bg-[#1B365D] px-4 py-2 text-xs font-semibold text-white hover:bg-[#142947]"
-            >
-              Open Blank Survey Form
-            </button>
           </div>
         ) : (
           <>
